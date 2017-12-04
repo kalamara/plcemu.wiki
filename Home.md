@@ -1,6 +1,5 @@
 PLC-EMU is a Programmable Logic Controller EMUlator for automation applications on linux with digital/analog IO cards, with C functions, Ladder Diagrams,or IEC61131-compliant Instruction List/Structured Text. It is a cheap and open alternative to PLCs. 
-[[project_screenshots]]
-[[project_admins]]
+
 
 [TOC]
 
