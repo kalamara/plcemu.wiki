@@ -87,34 +87,34 @@ their values in yml format.
 
 An example config.yml as included:
 
-`STEP:         10        #time cycle in milliseconds
-PIPE:         plcpipe   #UNIX path of named pipe polled for commands
+    STEP:         10        #time cycle in milliseconds
+    PIPE:         plcpipe   #UNIX path of named pipe polled for commands
 
-#hardware
-HW:         STDI/O      #just a text tag that appears in a footer
+    #hardware
+    HW:         STDI/O      #just a text tag that appears in a footer
 
-#user space interface:
-USPACE: 
+    #user space interface:
+    USPACE: 
     BASE:      50176            #hardware address base
     WR:        4               #write offset
     RD:        0                #read offset
 
 
-#COMEDI interface:
-COMEDI: 
+    #COMEDI interface:
+    COMEDI: 
     FILE:     0           #device and subdevice nodes of comedi driver.
     SUBDEV: 
         IN: 0
         OUT: 1
     
 
-#SIMULATION IO
-SIM: 
+    #SIMULATION IO
+    SIM: 
     INPUT:   sim.in
     OUTPUT:  sim.out
 
-#PROGRAM    
-DI:
+    #PROGRAM    
+    DI:
     - 16
     - INDEX: 0
       BYTE: 0
@@ -123,14 +123,14 @@ DI:
       BYTE: 0
       ID: B
     
-DQ: 
+    DQ: 
     - 2
     - INDEX: 0
       BYTE: 0
       ID: OUTPUT
         
 
-MREG:
+    MREG:
     - 4
     - INDEX: 0
       ID: RESULT
@@ -138,10 +138,10 @@ MREG:
      
     - INDEX: 1
       ID: TEMP
-PROGRAM:
+    PROGRAM:
     - 2 
     - INDEX: 0
-      ID: "gcd.il"`
+      ID: "gcd.il"
 
 # 6. PROGRAMMING
 
