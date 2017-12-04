@@ -1,4 +1,4 @@
-PLC-EMU is a Programmable Logic Controller EMUlator for automation applications on linux with digital/analog IO cards, with C functions, Ladder Diagrams,or IEC61131-compliant Instruction List/Structured Text. It is a cheap and open alternative to PLCs. 
+> > PLC-EMU is a Programmable Logic Controller EMUlator for automation applications on linux with digital/analog IO cards, with C functions, Ladder Diagrams,or IEC61131-compliant Instruction List/Structured Text. It is a cheap and open alternative to PLCs. 
 
 
 [TOC]
@@ -87,61 +87,61 @@ their values in yml format.
 
 An example config.yml as included:
 
-STEP:         10        #time cycle in milliseconds
-PIPE:         plcpipe   #UNIX path of named pipe polled for commands
+> STEP:         10        #time cycle in milliseconds
+> PIPE:         plcpipe   #UNIX path of named pipe polled for commands
 
-#hardware
-HW:         STDI/O      #just a text tag that appears in a footer
+> #hardware
+> HW:         STDI/O      #just a text tag that appears in a footer
 
-#user space interface:
-USPACE: 
-    BASE:      50176            #hardware address base
-    WR:        4               #write offset
-    RD:        0                #read offset
+> #user space interface:
+> USPACE: 
+>     BASE:      50176            #hardware address base
+>     WR:        4               #write offset
+>     RD:        0                #read offset
 
 
-#COMEDI interface:
-COMEDI: 
-    FILE:     0           #device and subdevice nodes of comedi driver.
-    SUBDEV: 
-        IN: 0
-        OUT: 1
-    
+> #COMEDI interface:
+> COMEDI: 
+>     FILE:     0           #device and subdevice nodes of comedi driver.
+>     SUBDEV: 
+>         IN: 0
+>         OUT: 1
+>     
 
-#SIMULATION IO
-SIM: 
-    INPUT:   sim.in
-    OUTPUT:  sim.out
+> #SIMULATION IO
+> SIM: 
+>     INPUT:   sim.in
+>     OUTPUT:  sim.out
 
-#PROGRAM    
-DI:
-    - 16
-    - INDEX: 0
-      BYTE: 0
-      ID: A
-    - INDEX: 1
-      BYTE: 0
-      ID: B
-    
-DQ: 
-    - 2
-    - INDEX: 0
-      BYTE: 0
-      ID: OUTPUT
-        
+> #PROGRAM    
+> DI:
+>     - 16
+>     - INDEX: 0
+>       BYTE: 0
+>       ID: A
+>     - INDEX: 1
+>       BYTE: 0
+>       ID: B
+>     
+> DQ: 
+>     - 2
+>     - INDEX: 0
+>       BYTE: 0
+>       ID: OUTPUT
+>         
 
-MREG:
-    - 4
-    - INDEX: 0
-      ID: RESULT
-      VALUE: 64   
-     
-    - INDEX: 1
-      ID: TEMP
-PROGRAM:
-    - 2 
-    - INDEX: 0
-      ID: "gcd.il"
+> MREG:
+>     - 4
+>     - INDEX: 0
+>       ID: RESULT
+>       VALUE: 64   
+>      
+>     - INDEX: 1
+>       ID: TEMP
+> PROGRAM:
+>     - 2 
+>     - INDEX: 0
+>       ID: "gcd.il"
 
 
 # 6. PROGRAMMING
