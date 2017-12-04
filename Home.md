@@ -4,12 +4,12 @@ PLC-EMU is a Programmable Logic Controller EMUlator for automation applications 
 [TOC]
 
 
-#1. OVERVIEW
+# 1. OVERVIEW
 
 PLC-EMU stands for Programmable Logic Controller EMUlator. This means PLC-EMU is a tool for emulating PLCs on a Linux box, using I/O cards. This way you can build a cheap alternative to PLC's, for use with automation applications. 
 
 
-#2. DEPENDENCIES/RECOMMENDATIONS
+# 2. DEPENDENCIES/RECOMMENDATIONS
 
 First of all, you need to install one or more digital I/O cards. 
 
@@ -32,7 +32,7 @@ In File Simulation mode, PLC-emu can be configured to read input bytes from
 an ASCII text file and send outputs to another text file.
 
 
-#3. CAPABILITIES
+# 3. CAPABILITIES
 
 PLC's are real time controllers whose function is to periodically read inputs, run several real time 
 tasks, and control outputs, in a steady time period, which in commercial PLC's 
@@ -52,7 +52,7 @@ of a user-defined number of memory variables which you may use in your programs.
 It also supports Timer and Blinking Timer (Pulse) registers, whose number and function 
 can as well be configured by the user.
 
-#4. INSTALLATION 
+# 4. INSTALLATION 
 
 Download the tarball from www.sourceforge.net/projects/plcemu
 
@@ -80,7 +80,7 @@ for text simulation mode.
 If you want to work with a stdout (printf) based user interface, you can configure with the option
 
 >/.configure --disable-ui 
-#5. CONFIGURATION
+# 5. CONFIGURATION
 
 Edit a config.yml file, which holds configuration variables and 
 their values in yml format. 
@@ -144,11 +144,11 @@ PROGRAM:
       ID: "gcd.il"
 
 
-#6. PROGRAMMING
+# 6. PROGRAMMING
 
 You can edit a text file with a task in LD or IL in your favorite text editor and then load it into PLC-EMU (see below).
 
-###Ladder Diagram
+### Ladder Diagram
 .ld files are in Ladder diagram format.
 The version of LD PLC-EMU supports, consists of the following operators and 
 operands.
@@ -224,7 +224,7 @@ Each output operand should appear only once.
  i1---i2----+
 
 
-###Instruction List
+###  Instruction List
 
 Alternatively, you can define a IEC61131-3 compatible Instruction List program in .il files. 
 Currently, subroutines are not implemented. 
@@ -313,11 +313,11 @@ JMP	    |?		    |CHARACTER STRING
     ST %q0 ; output gcd 
     end: LD %m3;
 
-##C "API"
+## C "API"
 
 TBD
 
-#7. INTERFACE
+# 7. INTERFACE
 
 Executing plcemu from the command line
 
@@ -326,7 +326,7 @@ Executing plcemu from the command line
     -c uses a configuration file like the one described in section 5, other than config.yml
     -h displays this help file
     
-#8. ISSUES
+# 8. ISSUES
 
 Please send feedback, questions, suggestions, requests, help(?) to:
 (kalamara AT users.sourceforge.net)
