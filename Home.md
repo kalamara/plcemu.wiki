@@ -487,6 +487,15 @@ This will force a value on a sequence block for debugging purposes.
 
 Reverts the FORCE command.
 
+    LOAD<filename>
+
+Load configuration in yml file 
+
+    SAVE<filename>
+Save current configuration, if filename given save as yml file 
+
+Reverts the FORCE command.
+
 <a name="DistributedUI"/> 
 
 ### Distributed UI
