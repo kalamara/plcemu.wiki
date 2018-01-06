@@ -500,7 +500,7 @@ Save current configuration, if filename given save as yml file otherwise default
 Optionally any kind of UI and any number of UI instances can be connected over zeromq sockets, locally or remotely. 
 The UI should continuously receive the PLC state in YML format in a PUB / SUB configuration, and asynchronously send commands in a REQUEST / REPLY fashion.
 To enable remote UI, run 
->/.configure --enable-sim 
+>/.configure --enable-ui
 
 <a name="Example UI client"/> 
 
