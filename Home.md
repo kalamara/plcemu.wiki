@@ -492,9 +492,7 @@ Reverts the FORCE command.
 Load configuration in yml file 
 
     SAVE<filename>
-Save current configuration, if filename given save as yml file 
-
-Reverts the FORCE command.
+Save current configuration, if filename given save as yml file otherwise default config.yml
 
 <a name="DistributedUI"/> 
 
